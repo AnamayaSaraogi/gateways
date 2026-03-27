@@ -1,0 +1,10 @@
+streamlit
+pandas
+matplotlib
+seaborn
+geopandas
+wordcloud
+nltk
+fiona
+pyproj
+rtree
